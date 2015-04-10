@@ -1,10 +1,3 @@
-preparation
-- resize image so that the smallest dimension is at least 64 pixels
-- add a gaussian blur to smooth out color variations
-- recalibrate colors so that the darkest becomes perfect black
-
-***
-
 colorX
 - divide color scale into X ranges
 - look at the percentage of an image's pixels that fall in each range
