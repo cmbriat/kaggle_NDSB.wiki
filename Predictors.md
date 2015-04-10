@@ -1,3 +1,11 @@
+Before calculating predictors on the images, here are the standardization steps that we took:
+ 1. resize image so that the smallest dimension is at least 64 pixels
+ 2. add a gaussian blur to smooth out color variations
+ 3. recalibrate colors so that the darkest becomes perfect black
+
+***
+***
+
 colorX
 - divide color scale into X ranges
 - look at the percentage of an image's pixels that fall in each range
