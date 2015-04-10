@@ -1,7 +1,9 @@
 In the end, we used SVM (kernel=radial, gamma=0.004, cost=4) with 271 predictors.
 
 leaderboard logloss = 1.142
+
 estimated logloss = 1.285
+
 estimated accuracy = 65.13%
 
 method:
