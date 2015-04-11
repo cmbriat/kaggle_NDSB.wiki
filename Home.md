@@ -1,6 +1,9 @@
-In this project, I store my code in text files, and use commands such as
+Here I share with you my approach to the [National Data Science Bowl](https://www.kaggle.com/c/datasciencebowl).
 
-    launch.path="C:/Users/cactus/Desktop/kaggle/code/RF_OOB.txt"
-    source(launch.path)
+The goal is to classify plankton images within 121 categories, while minimizing logloss (defined [here](https://www.kaggle.com/c/datasciencebowl/details/evaluation)). Here are some examples of the plankton images:
 
-in R to make it easier to run multiple Rs at the same time. Yes, my computer's name is cactus.
+
+
+There are 30,336 training observations and 130,400 test observations. Both the training and test sets have roughly the same distribution, which is unbalanced across the 121 classes. Indeed, the smallest class has only 9 observations, while the largest has 1,979.
+
+Note that in this project, we need to create our own predictors.
