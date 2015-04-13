@@ -1,6 +1,6 @@
 In the end, we used SVM with 271 predictors.
 
-* leaderboard logloss = 1.142
+* leaderboard logloss = 1.14
 * estimated logloss = 1.19
 * estimated accuracy = 67.09%
 
