@@ -20,7 +20,7 @@ gradientX
 ***
 
 corecolorX
-- remove ? couches d'oignons
+- remove ? layers
 - then proceed as with colorX
 
 ***
@@ -38,15 +38,9 @@ color_shape_WX
 ***
 
 shapes
-- IX: remove X couches d'oignon, then add X couches d'oignon
-- OX: add X couches d'oignon, then remove X couches d'oignon
+- IX: remove X layers, then add X layers
+- OX: add X layers, then remove X layers
 - calculate shape on that
-
-***
-
-shape
-PA	CPA	CXPA	CPP	CXPP	CAA	CXAA
-PA	RP	RA	RPA	XPA     RXP	RXA	RXPA
 
 ***
 
