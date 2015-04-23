@@ -4,4 +4,4 @@ The goal was to classify plankton images within 121 categories, while minimizing
 
 There were 30,336 training observations and 130,400 test observations. Both the training and test sets had roughly the same distribution, which was unbalanced. Indeed, the smallest class had only 9 observations, while the largest had 1,979.
 
-![df](file:///C:/Users/cactus/Desktop/kaggle/images/acantharia_protist/64.jpg)
+file:///C:/Users/cactus/Desktop/kaggle/images/acantharia_protist/64.jpg
